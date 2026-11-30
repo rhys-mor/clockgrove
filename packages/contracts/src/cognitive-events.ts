@@ -86,7 +86,7 @@ export interface CognitiveEventDraft {
   readonly payload: Readonly<Record<string, unknown>>;
 }
 
-const PROVENANCE_KEYS = [
+export const COGNITIVE_PROVENANCE_KEYS = [
   "ownerActorId",
   "sources",
   "acquisition",
